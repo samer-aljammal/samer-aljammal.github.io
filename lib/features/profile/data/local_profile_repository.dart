@@ -104,7 +104,7 @@ class LocalProfileRepository implements ProfileRepository {
       ),
       SocialLink(
         label: 'LinkedIn',
-        url: 'https://www.linkedin.com/in/samer-aljammal',
+        url: 'https://www.linkedin.com/in/samer-aljammal-dev',
         icon: Icons.work_outline_rounded,
       ),
     ],
